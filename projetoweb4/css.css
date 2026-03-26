@@ -4,7 +4,7 @@ body {
     background: linear-gradient(to right, #f4f4f4, #eaeaea);
 }
 
-/* NAVBAR */
+
 .navbar {
     background: linear-gradient(90deg, #8b0000, #b20000);
     padding: 15px 50px;
@@ -25,7 +25,7 @@ body {
     margin: 0 15px;
 }
 
-/* LINKS */
+
 .navbar a {
     color: white;
     text-decoration: none;
@@ -34,7 +34,7 @@ body {
     transition: 0.3s;
 }
 
-/* LINHA ANIMADA */
+
 .navbar a::after {
     content: "";
     position: absolute;
@@ -54,7 +54,7 @@ body {
     color: #ffd700;
 }
 
-/* LOGO */
+
 .logo {
     width: 65px;
     transition: 0.3s;
@@ -64,26 +64,26 @@ body {
     transform: scale(1.1);
 }
 
-/* CONTAINER */
+
 .container {
     padding: 80px 20px;
     text-align: center;
 }
 
-/* TÍTULO */
+
 .container h1 {
     color: #b20000;
     font-size: 42px;
     margin-bottom: 10px;
 }
 
-/* TEXTO */
+
 .container p {
     font-size: 20px;
     color: #444;
 }
 
-/* BOTÃO (se quiser usar depois) */
+
 .btn {
     display: inline-block;
     margin-top: 20px;
@@ -100,7 +100,7 @@ body {
     transform: scale(1.05);
 }
 
-/* FOOTER */
+
 footer {
     background: #111;
     color: white;
@@ -110,7 +110,7 @@ footer {
     font-size: 14px;
 }
 
-/* RESPONSIVO */
+
 @media (max-width: 768px) {
     .navbar {
         flex-direction: column;
