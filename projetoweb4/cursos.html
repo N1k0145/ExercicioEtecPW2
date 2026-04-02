@@ -8,9 +8,11 @@
 <body>
 
 <header>
-    <nav class="navbar">
-        <img src="img/logo.png" class="logo">
-        <ul>
+    <nav class="navbar" id="navbar">
+        <img src="C:\Users\Admin\Downloads\unnamedi.jpg" class="logo">
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <ul id="menu">
             <li><a href="index.html">Início</a></li>
             <li><a href="quem-somos.html">Quem Somos</a></li>
             <li><a href="cursos.html">Cursos</a></li>
@@ -19,18 +21,31 @@
     </nav>
 </header>
 
-<section class="container">
+<section class="container reveal">
     <h1>Nossos Cursos</h1>
-    <ul>
-        <li>Desenvolvimento de Sistemas</li>
-        <li>Administração</li>
-        <li>Logística</li>
-    </ul>
+
+    <div class="cards">
+        <div class="card">
+            <h2>💻 Desenvolvimento</h2>
+            <p>Programação e sistemas</p>
+        </div>
+
+        <div class="card">
+            <h2>📊 Administração</h2>
+            <p>Gestão empresarial</p>
+        </div>
+
+        <div class="card">
+            <h2>🚚 Logística</h2>
+            <p>Operações e transporte</p>
+        </div>
+    </div>
 </section>
 
-<footer>
+<footer class="footer">
     <p>© 2026 Etec Zona Leste</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>

@@ -7,12 +7,17 @@
 </head>
 <body>
 
+<!-- ------------------------ -->
+<!-- NAVBAR                  -->
+<!-- ------------------------ -->
 <header>
-    <nav class="navbar">
-        <img src="img/logo.png" class="logo" alt="Logo Etec">
+    <nav class="navbar inicio-navbar" id="navbar">
+        <img src="img/logo.png" class="logo">
 
-        <ul>
-            <li><a href="index.html">Início</a></li>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <ul id="menu">
+            <li><a href="index.html" class="active">Início</a></li>
             <li><a href="quem-somos.html">Quem Somos</a></li>
             <li><a href="cursos.html">Cursos</a></li>
             <li><a href="contato.html">Contato</a></li>
@@ -20,14 +25,54 @@
     </nav>
 </header>
 
-<section class="container">
-    <h1>Bem-vindo à Etec Zona Leste</h1>
-    <p>A Etec Zona Leste é referência em ensino técnico e médio de qualidade.</p>
+<!-- ------------------------ -->
+<!-- HERO SECTION             -->
+<!-- ------------------------ -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Construa seu futuro</h1>
+        <p>Ensino técnico gratuito e de qualidade</p>
+        <a href="cursos.html" class="btn">Ver Cursos</a>
+    </div>
 </section>
 
-<footer>
+<!-- ------------------------ -->
+<!-- DIFERENCIAIS / CARDS    -->
+<!-- ------------------------ -->
+<section class="container reveal">
+    <h1>Diferenciais</h1>
+    <div class="cards">
+        <div class="card">
+            <h2>🎓 Ensino de Excelência</h2>
+            <p>Alta qualidade educacional com professores qualificados.</p>
+        </div>
+        <div class="card">
+            <h2>💼 Foco na Carreira</h2>
+            <p>Preparação prática para o mercado de trabalho.</p>
+        </div>
+        <div class="card">
+            <h2>🚀 Futuro Promissor</h2>
+            <p>Ferramentas e oportunidades para crescer profissionalmente.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ------------------------ -->
+<!-- SEÇÃO DE CHAMADA        -->
+<!-- ------------------------ -->
+<section class="cta">
+    <h2>Pronto para começar?</h2>
+    <p>Matricule-se agora e transforme seu futuro com a Etec Zona Leste.</p>
+    <a href="cursos.html" class="btn">Inscreva-se</a>
+</section>
+
+<!-- ------------------------ -->
+<!-- FOOTER                  -->
+<!-- ------------------------ -->
+<footer class="footer">
     <p>© 2026 Etec Zona Leste | Todos os direitos reservados</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>

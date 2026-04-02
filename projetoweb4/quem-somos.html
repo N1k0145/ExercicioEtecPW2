@@ -8,9 +8,12 @@
 <body>
 
 <header>
-    <nav class="navbar">
+    <!-- Navbar vermelha específica desta página -->
+    <nav class="navbar quem-somos-navbar" id="navbar">
         <img src="img/logo.png" class="logo">
-        <ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <ul id="menu">
             <li><a href="index.html">Início</a></li>
             <li><a href="quem-somos.html">Quem Somos</a></li>
             <li><a href="cursos.html">Cursos</a></li>
@@ -19,14 +22,32 @@
     </nav>
 </header>
 
-<section class="container">
+<section class="container reveal">
     <h1>Quem Somos</h1>
-    <p>A Etec Zona Leste faz parte do Centro Paula Souza e oferece ensino gratuito e de qualidade.</p>
+    <p>A Etec Zona Leste faz parte do Centro Paula Souza e oferece ensino gratuito e de qualidade para preparar jovens e adultos para o mercado de trabalho.</p>
+
+    <div class="cards">
+        <div class="card">
+            <h2>Missão</h2>
+            <p>Formar profissionais competentes e cidadãos conscientes.</p>
+        </div>
+
+        <div class="card">
+            <h2>Visão</h2>
+            <p>Ser referência em ensino técnico na região.</p>
+        </div>
+
+        <div class="card">
+            <h2>Valores</h2>
+            <p>Excelência, ética, inovação e inclusão.</p>
+        </div>
+    </div>
 </section>
 
-<footer>
+<footer class="footer">
     <p>© 2026 Etec Zona Leste</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>

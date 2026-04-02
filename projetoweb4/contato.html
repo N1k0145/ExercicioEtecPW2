@@ -8,9 +8,11 @@
 <body>
 
 <header>
-    <nav class="navbar">
+    <nav class="navbar" id="navbar">
         <img src="img/logo.png" class="logo">
-        <ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <ul id="menu">
             <li><a href="index.html">Início</a></li>
             <li><a href="quem-somos.html">Quem Somos</a></li>
             <li><a href="cursos.html">Cursos</a></li>
@@ -19,26 +21,21 @@
     </nav>
 </header>
 
-<section class="container">
-    <h1>Fale Conosco</h1>
+<section class="container reveal">
+    <h1>Contato</h1>
 
-    <form action="processa.php" method="post">
-        <label>Nome:</label>
-        <input type="text" name="nome" required>
-
-        <label>Email:</label>
-        <input type="email" name="email" required>
-
-        <label>Mensagem:</label>
-        <textarea name="mensagem" required></textarea>
-
+    <form class="form">
+        <input type="text" placeholder="Nome">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Mensagem"></textarea>
         <button type="submit">Enviar</button>
     </form>
 </section>
 
-<footer>
+<footer class="footer">
     <p>© 2026 Etec Zona Leste</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
