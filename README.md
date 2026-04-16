@@ -49,4 +49,32 @@ Este projeto consiste em um website profissional desenvolvido como trabalho aval
 
 ---
 
-## 📁 Estrutura do Projeto
+## 🚀 Como Utilizar
+
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/N1k0145/ExercicioEtecPW2.git
+Navegue até o diretório do projeto:
+
+bash
+cd ExercicioEtecPW2
+Abra o arquivo index.html em seu navegador ou use um servidor local.
+
+📝 Requisitos Atendidos
+ HTML semântico e bem estruturado
+ CSS com boas práticas de design
+ Responsividade em dispositivos móveis
+ Documentação clara
+ Código organizado e comentado
+👨‍💻 Autor
+Nikolas Reinhardt Heiderich
+Aluno de Programação Web 2 - ETEC
+GitHub: @N1k0145
+
+🎯 Objetivo do Projeto
+Este exercício foi desenvolvido com o objetivo de aplicar e consolidar os conhecimentos adquiridos durante a disciplina de Programação Web 2, demonstrando proficiência em:
+
+Estruturação de projetos web
+Design e UX/UI
+Versionamento com Git
+Boas práticas de desenvolvimento
